@@ -4,6 +4,11 @@ titre: Zephyr Workflows
 
 # Zephyr Workflows
 
+> [!WARNING]
+> **Dépôt archivé, remplacé par [`catie-aq/workflows`](https://github.com/catie-aq/workflows).**
+>
+> Ne pas l'utiliser pour un nouveau projet : partir du guide [Adopter un pipeline](https://github.com/catie-aq/workflows/blob/main/docs/GU-001_adopter-un-pipeline.md). Les projets qui appellent déjà ces workflows peuvent continuer, mais aucun correctif ne sera plus apporté ici.
+
 Ce dépôt contient des workflows GitHub Actions réutilisables et des actions composites pour compiler et tester des applications, cartes, drivers et shields Zephyr. Vue d'ensemble de tous les workflows `catie-aq` : dépôt `catie-aq/sonu_workflow` (REF-001).
 
 ## Workflows réutilisables
